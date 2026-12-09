@@ -1,20 +1,20 @@
 {
-  "name": "superbot2",
-  "package": "superbot2",
-  "version": "1.0.0",
-  "title": "مكتبة superbot2 — مكتبة examples للغة APL للغة APL",
-  "description": "مكتبة examples للغة APL. كلمات عربية للغة APL تلف حزمة examples.",
-  "entry": "superbot2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "superbot2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "superbot2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-superbot2"
+ "name": "superbot2",
+ "package": "superbot2",
+ "version": "1.0.0",
+ "title": "مكتبة superbot2 للغة APL",
+ "description": "مكتبة examples للغة APL. كلمات عربية للغة APL تلف حزمة examples.",
+ "entry": "superbot2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "superbot2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "superbot2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-superbot2"
 }
